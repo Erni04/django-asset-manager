@@ -46,7 +46,7 @@ python manage.py runserver
 
 
 
-
+Note: Secret key is exposed for educational/demo purposes. In production, strictly use environment variables.
 
 
 
